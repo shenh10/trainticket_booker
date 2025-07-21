@@ -312,7 +312,7 @@ class Ticket(object):
         self.b.find_element_by_link_text(u'退出').click()
 
 if __name__ == '__main__':
-    ##start login
+    ##Start Login
     assert len(sys.argv) == 2, 'should provide the path of config file.'
     conf_file = sys.argv[1]
     ticket_theif = Ticket(conf_file) 
